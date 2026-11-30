@@ -33,6 +33,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=Caveat:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/assets/software-coach/coach.css" />
+  <link rel="stylesheet" href="/assets/software-coach/videos/gallery.css" />
 </head>
 <body data-page="software-coach">
 <!-- Google Tag Manager (noscript) -->
@@ -88,11 +89,9 @@
             </video>
           coach.js shows the pause button and handles reduced motion automatically.
         -->
-        <div class="placeholder">
-          <span class="ph-label">Placeholder &middot; real recording</span>
-          <span class="ph-title">A real person asks Coach for help, and Coach guides them inside the app</span>
-          <span class="ph-note">Silent 8&ndash;12 second loop from the beta. Captions around it follow the clip.</span>
-        </div>
+        <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="/assets/software-coach/videos/hero.jpg" aria-label="Software Coach showing the next step in Google Sheets">
+          <source src="/assets/software-coach/videos/hero.mp4" type="video/mp4" />
+        </video>
         <button type="button" class="video-toggle" aria-label="Pause video" hidden>
           <svg class="i-pause" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
           <svg class="i-play" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M8 5l11 7-11 7z" fill="currentColor"/></svg>
@@ -156,14 +155,40 @@
               <track kind="captions" src="/assets/software-coach/demo.en.vtt" srclang="en" label="English" default />
             </video>
         -->
-        <div class="placeholder">
-          <svg aria-hidden="true" viewBox="0 0 80 80" width="84" height="84"><circle cx="40" cy="40" r="38" fill="#06C015"/><path d="M33 26l22 14-22 14z" fill="#0F1923"/></svg>
-          <span class="ph-label">Placeholder &middot; real demo, 45&ndash;60 seconds</span>
-          <span class="ph-title">One real request, start to finish, recorded in the current beta</span>
-        </div>
+        <video id="coach-featured-video" class="demo-video" controls playsinline preload="metadata" poster="/assets/software-coach/videos/Captions_4UPt6P.jpg" data-video-id="google-sheets-pivot" data-video-title="Build a Pivot Table in Google Sheets" data-video-app="Google Sheets">
+          <source src="/assets/software-coach/videos/Captions_4UPt6P.mp4" type="video/mp4" />
+          Your browser does not support MP4 video.
+        </video>
         <figcaption class="visually-hidden">Software Coach demonstration video.</figcaption>
       </figure>
-      <p class="demo-note">With captions &middot; no sound needed</p>
+      <p class="demo-note">Real demonstrations · captions included in the videos</p>
+      <div id="coach-video-gallery" class="coach-gallery" aria-label="Choose a Software Coach demonstration">
+        <div class="coach-gallery-heading" aria-live="polite">
+          <h3 id="coach-video-title">Build a Pivot Table in Google Sheets</h3>
+          <p id="coach-video-app">Google Sheets · 1 of 4</p>
+        </div>
+        <div class="coach-gallery-toolbar">
+          <p>Choose a demonstration</p>
+          <div class="coach-gallery-arrows">
+            <button type="button" id="coach-gallery-prev" aria-label="Scroll videos left">&#8592;</button>
+            <button type="button" id="coach-gallery-next" aria-label="Scroll videos right">&#8594;</button>
+          </div>
+        </div>
+        <div class="coach-gallery-strip" id="coach-gallery-strip" role="group" aria-label="Video demonstrations">
+          <button type="button" class="coach-video-choice is-selected" aria-pressed="true" data-src="Captions_4UPt6P.mp4" data-poster="Captions_4UPt6P.jpg" data-id="google-sheets-pivot" data-title="Build a Pivot Table in Google Sheets" data-app="Google Sheets">
+            <img src="/assets/software-coach/videos/Captions_4UPt6P.jpg" alt="" loading="lazy" /><strong>Build a Pivot Table</strong><span>Google Sheets</span>
+          </button>
+          <button type="button" class="coach-video-choice" aria-pressed="false" data-src="Captions_pOTd8p.mp4" data-poster="Captions_pOTd8p.jpg" data-id="power-bi-report" data-title="Create a Report in Power BI" data-app="Power BI">
+            <img src="/assets/software-coach/videos/Captions_pOTd8p.jpg" alt="" loading="lazy" /><strong>Create a Report</strong><span>Power BI</span>
+          </button>
+          <button type="button" class="coach-video-choice" aria-pressed="false" data-src="Captions_3SlBlA.mp4" data-poster="Captions_3SlBlA.jpg" data-id="finder-organize" data-title="Organize Files in Finder" data-app="macOS Finder">
+            <img src="/assets/software-coach/videos/Captions_3SlBlA.jpg" alt="" loading="lazy" /><strong>Organize Files</strong><span>macOS Finder</span>
+          </button>
+          <button type="button" class="coach-video-choice" aria-pressed="false" data-src="Captions_diUj2l.mp4" data-poster="Captions_diUj2l.jpg" data-id="chrome-appearance" data-title="Change Chrome's Appearance" data-app="Google Chrome">
+            <img src="/assets/software-coach/videos/Captions_diUj2l.jpg" alt="" loading="lazy" /><strong>Change Appearance</strong><span>Google Chrome</span>
+          </button>
+        </div>
+      </div>
 
       <!--
         MORE DEMOS (later). Uncomment and add one <li> per real recording; styled 2-up on desktop, 1-up on phones,
@@ -276,5 +301,6 @@
 </footer>
 
 <script src="/assets/software-coach/coach.js" defer></script>
+<script src="/assets/software-coach/videos/gallery.js" defer></script>
 </body>
 </html>
