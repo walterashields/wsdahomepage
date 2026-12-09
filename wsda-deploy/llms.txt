@@ -1,0 +1,22 @@
+# Walter Shields Data Academy (WSDA)
+
+> Walter Shields Data Academy teaches working analysts to use AI across the full data workflow without losing judgment. It was founded by Walter Shields, creator of the PVC (Prompt, Validate, Communicate) methodology and a LinkedIn Learning instructor.
+
+## Main pages
+
+- [Home](https://wsdalearning.ai/): Overview of WSDA, the six-step AI-integrated system for data analysts, and the free tools.
+- [About Walter Shields](https://wsdalearning.ai/about): Background of the founder and creator of the PVC methodology.
+- [WSDA for Teams](https://wsdalearning.ai/teams): Team pilots of WSDA's six-step program for data and analytics teams.
+- [WSDA Software Coach](https://wsdalearning.ai/software-coach): A personal software guide that shows you the next step right on your screen. Free macOS beta.
+- [Contact](https://wsdalearning.ai/contact): Corporate AI training inquiries, speaking engagements, learner support and media requests.
+
+## Free tools
+
+- [WSDA SQL Editor](https://sqleditor.wsdalearning.ai): Write, run and validate SQL with AI feedback, with practice databases. The companion to Walter's LinkedIn Learning SQL courses.
+- [PVC Practitioner](https://pvc.wsdalearning.ai): An interactive workflow tool built around Prompt, Validate, Communicate.
+- [PortfolioLab](https://portfoliolab.wsdalearning.ai): A guided system for building a data analyst portfolio.
+
+## Elsewhere
+
+- [Walter Shields on LinkedIn](https://www.linkedin.com/in/waltershields/)
+- [SQL Essential Training on LinkedIn Learning](https://www.linkedin.com/learning/sql-essential-training-20685933)
