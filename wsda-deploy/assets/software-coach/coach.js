@@ -240,7 +240,7 @@
       ? new Promise(function (resolve) { setTimeout(function () { resolve({ ok: true, status: 202 }); }, 600); })
       : fetch("https://a.klaviyo.com/client/subscriptions/?company_id=" + encodeURIComponent(company), {
           method: "POST",
-          headers: { "Content-Type": "application/vnd.api+json", "Accept": "application/vnd.api+json", "revision": "2024-10-15" },
+          headers: { "Content-Type": "application/vnd.api+json", "Accept": "application/vnd.api+json", "revision": "2026-10-15" },
           body: JSON.stringify({
             data: {
               type: "subscription",
